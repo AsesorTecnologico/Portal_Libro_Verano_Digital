@@ -117,7 +117,7 @@ const courses = [
     { id: 19, name: "Razonamiento Matemático", description: "Problemas lógicos, secuencias, analogías y patrones.", area: "matematica" },
     { id: 20, name: "Trigonometría", description: "Triángulos, funciones trigonométricas, identidades y aplicaciones.", area: "matematica" },
     { id: 21, name: "Razonamiento Verbal 2", description: "Sinónimos, antónimos, analogías verbales y comprensión.", area: "comunicacion" },
-    { id: 22, name: "Inglés", description: "Gramática, vocabulario, tiempos verbales, lectura y comprensión en inglés", area: "comunicacion" }
+    { id: 22, name: "Ingles", description: "Gramática, vocabulario, tiempos verbales, lectura y comprensión en inglés", area: "comunicacion" }
 ];
 
 const areaNames = {
