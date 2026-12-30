@@ -1,0 +1,49 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f9fb;color:#103553;font:16px Arial,sans-serif}
+.wrap{width:min(1140px,92%);margin:auto}
+header{background:white}
+header .wrap, .toolbar,label,h2,button,a,#volumes{display:flex;align-items:center}
+header .wrap{gap:10px;height:68px;font-weight:800;font-size:22px;letter-spacing:-.8px}
+small{font-size:14px;font-weight:500;color:#536c7f;letter-spacing:0}
+header small{border-left:1px solid #cedde3;padding-left:17px;margin-left:8px}
+.hero{position:relative;background:linear-gradient(110deg,#d6faf4,#a3edfa);overflow:hidden}
+.hero svg{position:absolute;right:0;height:100%;bottom:0}
+.hero .wrap{position:relative;padding:49px 0 84px}
+b{color:#006c6b;font-size:12px;letter-spacing:2px}
+h1{font-size:clamp(32px,4.2vw,60px);margin:10px 0;letter-spacing:-.05em}
+span{color:#007875}
+p{margin:0;line-height:1.5}
+main{position:relative;top:-31px}
+.panel,a,label{background:white;border:1px solid #dfebef;border-radius:16px}
+.panel{padding:25px 28px 15px;box-shadow:0 7px 24px #16415e0d}
+h2{font-size:21px;letter-spacing:-.5px;gap:10px;margin:0}
+#levels,#grid{display:grid;gap:12px}
+#levels{grid-template-columns:repeat(5,1fr) 1.8fr 1.4fr;margin:17px 0 20px}
+button,input{font:inherit;color:inherit}
+button{font-size:15px;font-weight:bold;cursor:pointer;justify-content:center;gap:8px;padding:0 5px;background:white;border:1px solid #cedfe6;border-radius:10px;min-height:46px}
+button:hover,a:hover{border-color:#00938e;background:#effffc}
+#levels button[aria-pressed=true]{color:white;background:#007975;border-color:#007975;box-shadow:0 4px 10px #00797524}
+[hidden]{display:none!important}
+#volume-step{border-top:1px solid #e6eef1;padding-top:18px}
+#volumes{margin-top:12px;gap:9px;flex-wrap:wrap}
+#volumes button{border-color:#d3e4ea;min-height:40px;padding:0 16px;color:#516a7b}
+#volumes [aria-pressed=true]{background:#d9f6ef;color:#006762;border-color:#007975}
+.toolbar{justify-content:space-between;margin:27px 0 18px}
+.toolbar h2{font-size:25px}
+#count{background:#e1edf2;padding:4px 9px;border-radius:20px;font-weight:bold}
+label{padding:11px 15px;gap:10px;color:#536c7f;border-radius:11px}
+input{border:none;outline:none;width:210px;background:transparent}
+:focus-visible,label:focus-within{outline:3px solid #ee8d23;outline-offset:2px}
+input:focus-visible{outline:none}
+#grid{grid-template-columns:repeat(4,1fr);gap:16px}
+a{padding:21px;align-items:start;flex-direction:column;text-decoration:none;color:inherit;position:relative;box-shadow:0 3px 7px #10355305;transition:.16s}
+a:hover{transform:translateY(-3px);box-shadow:0 7px 18px #10355311}
+i{font:26px Arial;display:grid;place-items:center;border-radius:13px;width:49px;height:49px}
+a svg{position:absolute;right:20px;top:24px;color:#53778b}
+strong{font-size:18px;margin:16px 0 6px;letter-spacing:-.4px}
+footer{text-align:center;color:#567284;padding:20px;font-size:14px}
+@media(max-width:1100px){.hero svg{height:auto;width:62%}#grid{grid-template-columns:repeat(3,1fr)}#levels{gap:6px}button{font-size:14px}.hero p{max-width:39%}}
+@media(max-width:940px){#levels{grid-template-columns:repeat(10,1fr)}#levels button{grid-column:span 2}#levels button:nth-last-child(-n+2){grid-column:span 5}.hero .wrap{padding:32px 0 70px}.hero svg{width:68%}}
+@media(max-width:720px){#grid{grid-template-columns:repeat(2,1fr);gap:10px}.hero .wrap{padding:23px 0 30vw}.hero svg{width:100%}.hero p{max-width:100%;font-size:14px}.panel{padding:16px}header .wrap{font-size:18px;height:56px}header small{font-size:12px;padding-left:10px;margin:0}main{top:-12px}#levels{margin:12px 0}#levels button{font-size:13px;padding:5px}#volumes{gap:5px}#volumes button{padding:0;flex:1;gap:4px;font-size:13px}.toolbar{margin:20px 0 12px}.toolbar h2{font-size:20px}input{width:100%;min-width:0}label{width:51%;padding:10px}a{padding:13px}strong{font-size:16px;overflow-wrap:anywhere}a small{font-size:12px}a svg{right:12px}h1{font-size:8.3vw}}
+@media(max-width:420px){#levels button{font-size:12px;padding:4px 1px}#volumes svg{display:none}.panel{padding:12px}#levels{gap:4px}}
+.hero svg{mask-image:linear-gradient(to right,transparent,#000 22%)}@media(max-width:720px){.hero svg{mask-image:none}}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clases de Verano 2027 | Saco Oliveros</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="10" r="7" fill="#ffb51d"/><path fill="#008784" d="M1 10Q9 9 17 16V32Q9 26 1 27Z"/><path fill="#12477a" d="M35 10Q27 9 19 16V32Q27 26 35 27Z"/></svg>Saco Oliveros <small>Biblioteca digital</small></div></header>
+<div class="hero">
+<svg viewBox="0 0 790 260" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+<defs>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe66a"/><stop offset="1" stop-color="#ffa526"/></linearGradient>
+<g id="leaf"><path d="M0 0Q65 -72 150 0L117 -8L106 -19L110 -9L86 -13L76 -25L79 -12L55 -13L46 -20L48 -12Q20 -10 0 0"/></g>
+<g id="palm">
+<path d="M0 0Q52 -97 0 -188Q36 -88 -24 0" fill="#134767"/>
+<g transform="translate(0 -183)" fill="#007975"><use href="#leaf" transform="rotate(-30)"/><use href="#leaf" transform="scale(-1 1) rotate(-28)"/><use href="#leaf" transform="rotate(-74) scale(.66)"/></g>
+<g transform="translate(0 -183)" fill="#005566"><use href="#leaf" transform="rotate(14)"/><use href="#leaf" transform="scale(-1 1) rotate(9)"/><use href="#leaf" transform="scale(-1 1) rotate(45) scale(.76)"/><use href="#leaf" transform="rotate(60) scale(.72)"/></g></g>
+</defs>
+<circle cx="458" cy="135" r="103" fill="#fff8c2" opacity=".44"/><circle cx="458" cy="135" r="81" fill="url(#sun)"/>
+<path fill="white" opacity=".85" d="M300 116q4 -14 23 -14a30 30 0 0 1 57 -4q32 -2 38 18ZM494 81q4 -11 23 -10a21 21 0 0 1 40 -3q26 0 32 13Z"/>
+<path fill="none" stroke="#144966" stroke-width="3" stroke-linecap="round" d="M218 82q12 -3 19 8q3 -13 16 -15M265 48q14 0 21 10q6 -12 18 -11M299 69q8 -1 13 6q3 -7 11 -8"/>
+<path fill="#5bbac2" d="M502 166Q552 154 590 123T710 142L790 147V210H502Z"/>
+<path fill="#17c4ca" d="M0 204Q188 152 420 163T790 151V260H0Z"/>
+<path fill="#ffed9f" d="M384 166h148l-91 6 60 4 -79 4 54 6 -17 4 -61 -6 28 -6 -25 -3 24 -5Z"/>
+<g transform="translate(229 88)"><path fill="#fff" d="M49 4L4 82H49Z"/><path fill="#ff7148" d="M54 18Q86 52 87 82H54Z"/><path fill="#10456b" d="M0 87H96L79 100H16Z"/><path fill="#fb7048" d="M49 0v14L26 7Z"/></g>
+<path fill="#009fb8" d="M0 248Q155 170 325 195T790 184V260H0Z"/>
+<path stroke="#e6ffff" stroke-width="3" stroke-linecap="round" d="M153 204h30m18 -23h15m122 22h48m-89 14h23m198 -28h34m-154 34h21"/>
+<use href="#palm" transform="translate(597 237) rotate(-15) scale(.64)"/>
+<use href="#palm" transform="translate(692 244) rotate(4)"/>
+<path fill="#ffdb88" d="M378 260Q605 181 790 212V260Z"/>
+<path fill="#ffbd5b" d="M540 260Q710 208 790 232V260Z"/>
+</svg>
+<div class="wrap"><b>SECUNDARIA</b><h1>Clases de <span>Verano 2027</span></h1><p>Elige tu nivel y tomo para acceder a los libros digitales.</p></div>
+</div>
+<main class="wrap">
+<section class="panel">
+<h2>1. Selecciona tu nivel</h2>
+<div id="levels" role="group" aria-label="Nivel"></div>
+<section id="volume-step" hidden>
+<h2>2. Selecciona el tomo</h2>
+<div id="volumes" role="group" aria-label="Tomo"></div>
+</section>
+</section>
+<section id="course-step" hidden>
+<div class="toolbar"><h2>3. Cursos <small id="count" aria-live="polite"></small></h2><label><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" placeholder="Buscar curso" aria-label="Buscar curso"></label></div>
+<div id="grid"></div>
+</section>
+</main>
+<footer>© 2027 Saco Oliveros · Biblioteca digital</footer>
+<script src="script.js"></script>
+</body></html>
